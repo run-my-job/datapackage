@@ -1,18 +1,9 @@
 name: general
 
-on:
-  push:
-    branches:
-      - main
-    tags:
-      - v*.*.*
-  pull_request:
-    branches:
-      - main
-
+on: push
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
